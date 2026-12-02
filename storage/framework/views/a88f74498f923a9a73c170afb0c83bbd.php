@@ -40,7 +40,7 @@
                     <button type="submit" class="nav-button">Cerrar sesión</button>
                 </form>
             <?php else: ?>
-                <a href="<?php echo e(route('login')); ?>">Ingresar</a>
+                <a href="<?php echo e(route('login')); ?>">Iniciar sesión</a>
                 <a href="<?php echo e(route('register')); ?>" class="nav-cta">Crear cuenta</a>
             <?php endif; ?>
         </nav>

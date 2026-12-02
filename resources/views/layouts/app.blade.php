@@ -40,7 +40,7 @@
                     <button type="submit" class="nav-button">Cerrar sesión</button>
                 </form>
             @else
-                <a href="{{ route('login') }}">Ingresar</a>
+                <a href="{{ route('login') }}">Iniciar sesión</a>
                 <a href="{{ route('register') }}" class="nav-cta">Crear cuenta</a>
             @endauth
         </nav>
