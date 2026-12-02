@@ -385,3 +385,120 @@ a {
         gap: 15px;
     }
 }
+
+/* ===== CREAR CUENTA ===== */
+.register-page {
+    --register-ink: #142640;
+    --register-blue: #2455a4;
+    width: min(100%, 1080px);
+    min-height: 650px;
+    margin: 30px auto 46px;
+    display: grid;
+    grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+    overflow: hidden;
+    border: 1px solid #e4eaf2;
+    border-radius: 22px;
+    background: #fff;
+    box-shadow: 0 20px 55px rgba(27, 48, 78, .09);
+}
+
+.register-intro {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 58px 46px;
+    overflow: hidden;
+    color: #fff;
+    background: radial-gradient(circle at 12% 92%, rgba(70, 133, 220, .34), transparent 34%), linear-gradient(145deg, #142b4b 0%, #1c477d 100%);
+}
+
+.register-intro::before, .register-intro::after {
+    position: absolute;
+    content: "";
+    border: 1px solid rgba(255, 255, 255, .09);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.register-intro::before { width: 390px; height: 390px; right: -230px; top: -190px; }
+.register-intro::after { width: 290px; height: 290px; right: -185px; top: -140px; }
+
+.register-kicker, .register-step {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .13em;
+}
+
+.register-kicker { color: #c5dcff; }
+.register-kicker-dot { width: 7px; height: 7px; border-radius: 50%; background: #79d8be; box-shadow: 0 0 0 4px rgba(121, 216, 190, .14); }
+
+.register-intro h1 {
+    margin: 25px 0 15px;
+    max-width: 430px;
+    color: #fff;
+    font-family: Manrope, Arial, sans-serif;
+    font-size: clamp(32px, 3.4vw, 43px);
+    font-weight: 800;
+    line-height: 1.16;
+    letter-spacing: -.045em;
+}
+
+.register-intro h1 em { color: #9de4ce; font-style: normal; }
+.register-intro > p { max-width: 350px; color: #d0dced; font-size: 14px; line-height: 1.8; }
+
+.register-benefits { display: grid; gap: 21px; margin-top: 38px; }
+.register-benefit { display: flex; align-items: center; gap: 13px; }
+.benefit-icon { display: grid; flex: 0 0 36px; width: 36px; height: 36px; place-items: center; border: 1px solid rgba(255,255,255,.2); border-radius: 11px; color: #a5e7d3; background: rgba(255,255,255,.08); font-size: 17px; font-weight: 700; }
+.register-benefit strong, .register-benefit small { display: block; }
+.register-benefit strong { color: #fff; font-size: 12px; font-weight: 700; }
+.register-benefit small { margin-top: 3px; color: #bdcde0; font-size: 11px; }
+.register-quote { display: flex; align-items: center; gap: 10px; margin-top: 43px; padding-top: 21px; border-top: 1px solid rgba(255,255,255,.16); }
+.register-quote > span { height: 30px; color: #9de4ce; font-family: Georgia, serif; font-size: 39px; line-height: 1; }
+.register-quote p { color: #dce7f4; font-size: 12px; }
+
+.register-card { align-self: center; width: 100%; max-width: 560px; margin: auto; padding: 48px 50px 38px; }
+.register-card-heading { margin-bottom: 25px; }
+.register-step { color: var(--register-blue); font-size: 9px; }
+.register-card-heading h2 { margin: 8px 0 4px; color: var(--register-ink); font-family: Manrope, Arial, sans-serif; font-size: 28px; font-weight: 800; letter-spacing: -.04em; }
+.register-card-heading p { color: #718096; font-size: 13px; }
+.register-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px 14px; }
+.register-field { display: grid; min-width: 0; gap: 7px; color: #34445b; font-size: 11px; font-weight: 700; }
+.register-field-wide { grid-column: 1 / -1; }
+.register-field input, .register-field select { width: 100%; min-height: 45px; padding: 0 12px; border: 1px solid #dfe6ef; border-radius: 9px; outline: none; color: #24364d; background: #fbfcfe; font: 400 12px Arial, sans-serif; transition: border-color .18s ease, box-shadow .18s ease, background .18s ease; }
+.register-field input::placeholder { color: #9aa7b7; }
+.register-field input:focus, .register-field select:focus { border-color: #5780bd; background: #fff; box-shadow: 0 0 0 3px rgba(36, 85, 164, .11); }
+.register-submit { display: flex; width: 100%; min-height: 48px; align-items: center; justify-content: center; gap: 9px; margin-top: 23px; border: 0; border-radius: 9px; color: #fff; background: linear-gradient(100deg, #2455a4, #326bb8); box-shadow: 0 7px 15px rgba(36,85,164,.2); cursor: pointer; font: 700 13px Arial, sans-serif; transition: transform .18s ease, box-shadow .18s ease; }
+.register-submit:hover { transform: translateY(-1px); box-shadow: 0 10px 19px rgba(36,85,164,.27); }
+.register-submit span { font-size: 18px; line-height: 1; }
+.register-login { margin-top: 17px; color: #718096; text-align: center; font-size: 12px; }
+.register-login a { color: var(--register-blue); font-weight: 700; }
+.register-login a:hover { text-decoration: underline; }
+.register-privacy { display: flex; justify-content: center; gap: 6px; margin-top: 23px; padding-top: 16px; border-top: 1px solid #edf0f5; color: #8793a2; font-size: 10px; }
+.register-privacy span { color: #408b73; }
+
+@media (max-width: 900px) {
+    .register-page { grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); }
+    .register-intro { padding: 42px 30px; }
+    .register-card { padding: 40px 32px 32px; }
+}
+
+@media (max-width: 680px) {
+    .register-page { width: 100%; min-height: 0; margin: 12px auto 28px; grid-template-columns: 1fr; border-radius: 16px; }
+    .register-intro { padding: 30px 25px 26px; }
+    .register-intro h1 { margin: 16px 0 9px; font-size: 30px; }
+    .register-intro > p { font-size: 12px; }
+    .register-benefits, .register-quote { display: none; }
+    .register-card { padding: 29px 24px 25px; }
+    .register-card-heading { margin-bottom: 20px; }
+    .register-card-heading h2 { font-size: 25px; }
+    .register-fields { grid-template-columns: 1fr; gap: 14px; }
+    .register-field-wide { grid-column: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .register-field input, .register-field select, .register-submit { transition: none; }
+}
